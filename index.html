@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script type="text/javascript" src="https://p5livemedia.itp.io/simplepeer.min.js"></script>
+    <script type="text/javascript" src="https://p5livemedia.itp.io/socket.io.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.1.9/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.1.9/addons/p5.sound.min.js"></script>
+    <script type="text/javascript" src="https://p5livemedia.itp.io/p5livemedia.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="toolbar">
+        <h1>Networked Scrapbook ♡</h1>
+
+        <input type="text" id="roomName" value="scrapbook">
+        <button id="connect">Start Camera ♡</button>
+
+        <div id="textControls">
+            <input type="text" id="textInput" placeholder="Write something... ♡">
+            <button id="addText">Add Text ♡</button>
+        </div>
+
+        <button id="saveBook">Save Scrapbook ♡</button>
+
+        <button id="musicButton">Music ♫</button>
+    </div>
+
+    <div id="main">
+        <div id="stickerTray">
+            <h2>Stickers ♡</h2>
+
+            <div id="stickers"></div>
+        </div>
+
+        <div id="videoStuff"></div>
+    </div>
+
+    <script src="sketch.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,135 @@
+
+body {
+    margin: 0;
+    background-image: url("images/bkg.jpeg");
+    background-size: 350px;
+    background-repeat: repeat;
+    font-family: "Quicksand", sans-serif;
+    min-height: 100vh;
+}
+
+#toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+h1 {
+    font-family: "Pacifico", cursive;
+    font-weight: normal;
+    font-size: 32px;
+    color: #b94e7b;
+    margin: 0;
+}
+
+h2 {
+    font-family: "Pacifico", cursive;
+    font-weight: normal;
+    font-size: 20px;
+    color: #b94e7b;
+    text-align: center;
+    margin: 5px 0 15px;
+}
+
+button {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    color: #b94e7b;
+    background-color: #fff5f8;
+    border: 2px solid #e9a4be;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #f9d1e0;
+}
+
+#roomName {
+    display: none;
+}
+
+#main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+}
+
+#stickerTray {
+    width: 150px;
+    flex-shrink: 0;
+    background-color: #fff5f8;
+    border: 2px solid #e9a4be;
+    border-radius: 20px;
+    padding: 15px;
+    max-height: 65vh;
+    overflow-y: auto;
+    box-shadow: 3px 4px 0px #e9a4be;
+}
+
+#stickers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+#stickers img {
+    width: 100%;
+    height: 65px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#stickers img:hover {
+    transform: scale(1.1);
+}
+
+#videoStuff {
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+}
+
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto !important;
+}
+
+
+
+#textInput {
+    font-family: "Quicksand", sans-serif;
+    font-size: 14px;
+    color: #b94e7b;
+    background-color: #fff5f8;
+    border: 2px solid #e9a4be;
+    border-radius: 20px;
+    padding: 10px 15px;
+    outline: none;
+}
+
+#textInput::placeholder {
+    color: #c98ba5;
+}
+
+#textInput:focus {
+    border-color: #b94e7b;
+}
+
+
+
+
+#textControls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* tesitng */
